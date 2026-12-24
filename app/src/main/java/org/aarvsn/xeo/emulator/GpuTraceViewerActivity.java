@@ -1,8 +1,8 @@
-package org.adars.xeo.emulator;
+package org.aarvsn.xeo.emulator;
 
 import android.os.Bundle;
 
-import org.adars.xeo.R;
+import org.aarvsn.xeo.R;
 
 /**
  * Vulkan GPU trace viewer — developer / debug tool.

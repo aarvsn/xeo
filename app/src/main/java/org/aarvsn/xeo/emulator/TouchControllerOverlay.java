@@ -1,4 +1,4 @@
-package org.adars.xeo.emulator;
+package org.aarvsn.xeo.emulator;
 
 import android.content.Context;
 import android.content.SharedPreferences;

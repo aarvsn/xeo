@@ -1,4 +1,4 @@
-package org.adars.xeo.emulator;
+package org.aarvsn.xeo.emulator;
 
 import android.annotation.SuppressLint;
 import android.app.Activity;
@@ -11,8 +11,8 @@ import android.view.View;
 
 import androidx.annotation.Nullable;
 
-import org.adars.xeo.R;
-import org.adars.xeo.XeoRuntimeException;
+import org.aarvsn.xeo.R;
+import org.aarvsn.xeo.XeoRuntimeException;
 
 /**
  * Abstract base activity that bridges the Android view system to the
@@ -33,7 +33,7 @@ public abstract class WindowedAppActivity extends Activity {
      * (patches/ui/windowed_app_context_android.cc) and must match exactly.
      */
     public static final String EXTRA_CVARS =
-            "org.adars.xeo.WindowedAppActivity.EXTRA_CVARS";
+            "org.aarvsn.xeo.WindowedAppActivity.EXTRA_CVARS";
 
     static {
         System.loadLibrary("xeo");

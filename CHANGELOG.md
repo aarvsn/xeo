@@ -5,6 +5,41 @@ All notable changes to **Xeo** are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.5.4] — 2026-12-24
+
+First release published under [Aarvsn](https://github.com/aarvsn/xeo). Xeo is
+back after the project's previous homes were archived.
+
+### Versioning
+
+- `versionName`: `0.5.4` (stable).
+- `versionCode`: `7`.
+- `gradle.properties` is now the single source of truth for release metadata:
+  `app/build.gradle` reads `xeo.version`, `xeo.versionCode`, and
+  `xeo.applicationId` instead of repeating the values as literals.
+
+### Changed
+
+- **Breaking — package identity:** Application ID, Gradle namespace, and Java
+  package renamed from `org.adars.xeo` to `org.aarvsn.xeo`, matching the new
+  project ownership.
+  - Java sources moved to `app/src/main/java/org/aarvsn/xeo/`; layouts, imports,
+    and the theme/activity references were updated accordingly.
+  - JNI symbols renamed from `Java_org_adars_xeo_*` to `Java_org_aarvsn_xeo_*`
+    and `libxeo.so` exports follow the new package.
+  - The `EXTRA_CVARS` intent-extra key is now
+    `org.aarvsn.xeo.WindowedAppActivity.EXTRA_CVARS` on both the Java and the
+    native side.
+  - ProGuard keep rules updated to the new package.
+  - Game-patch search paths in `patches/kernel/user_module.cc` now use
+    `Xeo/patches` and `Android/data/org.aarvsn.xeo/patches`.
+  - Because the Application ID changed, 0.5.4 installs side by side with 0.5.3
+    rather than over it, and does not inherit its app data directory.
+- Repository, README build instructions, and contributing guide now point at
+  `aarvsn/xeo`. Earlier releases stay available at `ChuckStation/xeo`
+  (`v0.5.1`–`v0.5.3`) and `xenia-android/xenia-android`
+  (`0.1.0-alpha`–`0.5.0-beta`).
+
 ## [0.5.3] — 2026-08-12
 
 ### Versioning

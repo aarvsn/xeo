@@ -1,4 +1,4 @@
-package org.adars.xeo.utils;
+package org.aarvsn.xeo.utils;
 
 import android.graphics.Bitmap;
 

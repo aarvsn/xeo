@@ -11,7 +11,7 @@
 ## Building
 
 ```bash
-git clone https://github.com/ChuckStation/xeo.git
+git clone https://github.com/aarvsn/xeo.git
 cd xeo
 git submodule update --init --depth 1 xenia-upstream
 bash setup.sh
@@ -27,14 +27,14 @@ The resulting APK is written to `app/build/outputs/apk/release/app-release.apk`.
 ```
 xeo/
 ├── app/                       # Android application module (Gradle)
-│   ├── build.gradle           # Version 0.5.3, applicationId org.adars.xeo
+│   ├── build.gradle           # Version 0.5.4, applicationId org.aarvsn.xeo
 │   ├── proguard-rules.pro     # Keeps JNI bridge symbols
 │   └── src/main/
 │       ├── AndroidManifest.xml
-│       ├── java/org/adars/xeo/            # Java sources (package org.adars.xeo)
+│       ├── java/org/aarvsn/xeo/            # Java sources (package org.aarvsn.xeo)
 │       ├── cpp/                # CMakeLists.txt → libxeo.so
 │       │   ├── CMakeLists.txt
-│       │   ├── jni/            # JNI bridge → Java_org_adars_xeo_*
+│       │   ├── jni/            # JNI bridge → Java_org_aarvsn_xeo_*
 │       │   └── custom_include/ # Build-time stubs
 │       └── res/                # Strings, themes, colors, layouts
 ├── patches/                    # C++ sources layered on top of xenia-upstream
@@ -44,6 +44,24 @@ xeo/
 └── gradle/                     # Wrapper, properties
 ```
 
+## Releases
+
+Xeo lives at [`aarvsn/xeo`](https://github.com/aarvsn/xeo). Older builds are
+still downloadable from the two previous homes, both now archived:
+
+| Releases | Repository |
+| -------- | ---------- |
+| `0.1.0-alpha` … `0.5.0-beta` | [`xenia-android/xenia-android`](https://github.com/xenia-android/xenia-android) |
+| `v0.5.1` … `v0.5.3` | [`ChuckStation/xeo`](https://github.com/ChuckStation/xeo) |
+| `v0.5.4` and later | [`aarvsn/xeo`](https://github.com/aarvsn/xeo) |
+
+> **Upgrading from 0.5.3 or older:** the Application ID changed from
+> `org.adars.xeo` to `org.aarvsn.xeo`. Android treats this as a different app,
+> so 0.5.4 installs alongside the old build instead of replacing it. Uninstall
+> the old version once you are happy with 0.5.4. Data under
+> `Android/data/org.adars.xeo/` (savestates and custom patches) is not migrated;
+> copy it to `Android/data/org.aarvsn.xeo/` if you want to keep it.
+
 ## Relationship to upstream
 
 Xeo pulls in `xenia-canary/xenia-canary` (branch `canary_experimental`) as a git
@@ -52,8 +70,8 @@ overrides that are layered on top of the upstream tree by `setup.sh` before the
 native build runs. Xeo never modifies the submodule in place — every Android
 adaptation lives in this repository.
 
-The Java package is `org.adars.xeo` and matches the user-facing Application ID
-set in `app/build.gradle`. Native JNI symbols follow the `Java_org_adars_xeo_*`
+The Java package is `org.aarvsn.xeo` and matches the user-facing Application ID
+set in `app/build.gradle`. Native JNI symbols follow the `Java_org_aarvsn_xeo_*`
 prefix and are compiled into `libxeo.so`.
 
 ## License

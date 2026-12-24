@@ -1,4 +1,4 @@
-package org.adars.xeo.ui;
+package org.aarvsn.xeo.ui;
 
 import android.view.LayoutInflater;
 import android.view.View;
@@ -11,8 +11,8 @@ import androidx.recyclerview.widget.DiffUtil;
 import androidx.recyclerview.widget.ListAdapter;
 import androidx.recyclerview.widget.RecyclerView;
 
-import org.adars.xeo.R;
-import org.adars.xeo.utils.GameEntry;
+import org.aarvsn.xeo.R;
+import org.aarvsn.xeo.utils.GameEntry;
 
 /**
  * RecyclerView adapter that displays the scanned game library.

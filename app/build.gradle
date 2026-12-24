@@ -2,8 +2,13 @@ plugins {
     id 'com.android.application'
 }
 
+// Single source of truth for release metadata lives in gradle.properties.
+def xeoVersion = providers.gradleProperty('xeo.version').get()
+def xeoVersionCode = providers.gradleProperty('xeo.versionCode').get().toInteger()
+def xeoApplicationId = providers.gradleProperty('xeo.applicationId').get()
+
 android {
-    namespace 'org.adars.xeo'
+    namespace xeoApplicationId
     compileSdk 35
 
     // Pin the exact NDK version. AGP 8.2+ warns if ndkVersion is absent
@@ -11,12 +16,12 @@ android {
     ndkVersion '26.1.10909125'
 
     defaultConfig {
-        applicationId 'org.adars.xeo'
+        applicationId xeoApplicationId
         // API 24 = Android 7.0, minimum for Vulkan 1.0
         minSdk 24
         targetSdk 35
-        versionCode 6
-        versionName "0.5.3"
+        versionCode xeoVersionCode
+        versionName xeoVersion
 
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
 
