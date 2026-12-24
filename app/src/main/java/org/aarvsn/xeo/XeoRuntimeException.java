@@ -1,4 +1,4 @@
-package org.adars.xeo;
+package org.aarvsn.xeo;
 
 /**
  * Base class for all unchecked exceptions thrown by Xeo components.

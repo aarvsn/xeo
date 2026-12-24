@@ -21,7 +21,7 @@ Personal attacks, harassment, and discrimination are not tolerated.
 
 1. Open an issue first for any non-trivial change. This avoids wasted work
    when the change is out of scope for the project.
-2. Fork `adars-org/xeo`, create a feature branch off `main`, and rebase on
+2. Fork `aarvsn/xeo`, create a feature branch off `main`, and rebase on
    the latest `main` before submitting.
 3. Keep PRs focused: one logical change per PR. Mixed refactors and feature
    work are hard to review and slow to land.
@@ -30,7 +30,7 @@ Personal attacks, harassment, and discrimination are not tolerated.
 
 ## Code style
 
-- **Java:** 4-space indent, no tabs. Follow the existing `org.adars.xeo`
+- **Java:** 4-space indent, no tabs. Follow the existing `org.aarvsn.xeo`
   package conventions. Use `final` on parameters and locals where the
   reference is never reassigned — the existing code does this consistently.
 - **C++:** Follow the upstream Xenia style (`xenia-upstream/xenia/.clang-format`).

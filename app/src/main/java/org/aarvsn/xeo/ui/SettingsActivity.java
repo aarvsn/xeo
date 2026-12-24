@@ -1,11 +1,11 @@
-package org.adars.xeo.ui;
+package org.aarvsn.xeo.ui;
 
 import android.os.Bundle;
 
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.preference.PreferenceFragmentCompat;
 
-import org.adars.xeo.R;
+import org.aarvsn.xeo.R;
 
 /**
  * Hosts the preferences fragment for emulator configuration.

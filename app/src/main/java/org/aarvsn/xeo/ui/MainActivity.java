@@ -1,4 +1,4 @@
-package org.adars.xeo.ui;
+package org.aarvsn.xeo.ui;
 
 import android.app.Activity;
 import android.content.Intent;
@@ -17,13 +17,13 @@ import androidx.appcompat.app.AppCompatActivity;
 import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
 
-import org.adars.xeo.R;
-import org.adars.xeo.emulator.EmulatorActivity;
-import org.adars.xeo.emulator.GpuTraceViewerActivity;
-import org.adars.xeo.emulator.WindowedAppActivity;
-import org.adars.xeo.utils.GameEntry;
-import org.adars.xeo.utils.GameLibraryManager;
-import org.adars.xeo.utils.PathUtils;
+import org.aarvsn.xeo.R;
+import org.aarvsn.xeo.emulator.EmulatorActivity;
+import org.aarvsn.xeo.emulator.GpuTraceViewerActivity;
+import org.aarvsn.xeo.emulator.WindowedAppActivity;
+import org.aarvsn.xeo.utils.GameEntry;
+import org.aarvsn.xeo.utils.GameLibraryManager;
+import org.aarvsn.xeo.utils.PathUtils;
 
 import java.util.List;
 

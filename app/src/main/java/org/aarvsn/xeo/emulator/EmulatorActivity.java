@@ -1,4 +1,4 @@
-package org.adars.xeo.emulator;
+package org.aarvsn.xeo.emulator;
 
 import android.content.Intent;
 import android.net.Uri;
@@ -9,8 +9,8 @@ import android.view.WindowInsets;
 import android.view.WindowInsetsController;
 import android.widget.Toast;
 
-import org.adars.xeo.R;
-import org.adars.xeo.utils.PathUtils;
+import org.aarvsn.xeo.R;
+import org.aarvsn.xeo.utils.PathUtils;
 
 /**
  * Full-screen emulator activity that runs an Xbox 360 game.

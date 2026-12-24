@@ -292,7 +292,7 @@ bool AndroidWindowedAppContext::Initialize(JNIEnv* ui_thread_jni_env,
         } else {
           jstring launch_arguments_extra_name =
               ui_thread_jni_env_->NewStringUTF(
-                  "org.adars.xeo.WindowedAppActivity.EXTRA_CVARS");
+                  "org.aarvsn.xeo.WindowedAppActivity.EXTRA_CVARS");
           if (!launch_arguments_extra_name) {
             __android_log_write(
                 ANDROID_LOG_ERROR, "AndroidWindowedAppContext",

@@ -1,4 +1,4 @@
-package org.adars.xeo.utils;
+package org.aarvsn.xeo.utils;
 
 import android.content.Context;
 import android.content.SharedPreferences;
