@@ -67,7 +67,14 @@ jobs:
           validate-wrappers: false
 
       - name: Set up Android SDK
-        uses: android-actions/setup-android@v3
+        uses: android-actions/setup-android@v4
+        with:
+          # Reuse the cmdline-tools preinstalled on the runner (20.0)
+          # instead of downloading another copy.
+          cmdline-tools-version: '14742923'
+          # The legacy 'tools' package is no longer served by Google, so
+          # installing it aborts the action. cmdline-tools replaces it.
+          packages: platform-tools
 
       - name: Install NDK and CMake
         run: |
@@ -135,7 +142,10 @@ jobs:
           validate-wrappers: false
 
       - name: Set up Android SDK
-        uses: android-actions/setup-android@v3
+        uses: android-actions/setup-android@v4
+        with:
+          cmdline-tools-version: '14742923'
+          packages: platform-tools
 
       - name: Run lint
         run: |
